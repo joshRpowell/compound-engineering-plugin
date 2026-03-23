@@ -27,7 +27,13 @@
         "knowledge-management",
         "image-generation"
       ],
-      "source": "./plugins/compound-engineering"
+      "source": {
+        "source": "git-subdir",
+        "url": "EveryInc/compound-engineering-plugin",
+        "path": "plugins/compound-engineering",
+        "ref": "compound-engineering-v2.49.0",
+        "sha": "0099af7ba4812dc0a546afead1f24ab3c2dd9378"
+      }
     },
     {
       "name": "coding-tutor",
@@ -44,7 +50,13 @@
         "spaced-repetition",
         "education"
       ],
-      "source": "./plugins/coding-tutor"
+      "source": {
+        "source": "git-subdir",
+        "url": "EveryInc/compound-engineering-plugin",
+        "path": "plugins/coding-tutor",
+        "ref": "coding-tutor-v1.2.1",
+        "sha": "51f906c9ffb94a8487bb6418549be93648b32d4a"
+      }
     }
   ]
 }
